@@ -1,0 +1,12 @@
+# Credenciales reales (nunca subir)
+config.php
+
+# Respaldos, logs y archivos del servidor
+*.log
+*.sql.bak
+*.zip
+error_log
+.env
+.DS_Store
+.idea/
+.vscode/
